@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/liiuhaao/GOVERN",
+  "commit": "4a4e0abba91d4d3d543214416a93f504605921d2",
+  "files_sha256": {
+    "codes/models/EdgePredictor.py": "e24427e382af59399c054c9fa8d8ce258deecd955acdd6b8ba47d0a8ec62a84b",
+    "codes/models/GOVERN.py": "df367e192e1de00b662361e00101d383df5408a74992d2bb8d7329ccea448443",
+    "codes/models/GOVERNConv.py": "f1293db3bbe805d0ad30241e3645b27b04bc871650fdc1e625afa940c8ef66ae",
+    "codes/models/Projector.py": "02fac19ce51efcea41bc2fd6ae1d883254dcb30a1314cdba614706cb7f84fd57",
+    "codes/utils/transforms.py": "c5481db9c4f1cefc391b6424e0c402adec7287d76888979f1a5b03c6309db60b"
+  },
+  "license": "No license file in the pinned upstream repository."
+}

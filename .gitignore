@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv*/
+.cache/
+outputs/
+results/
+tests/
+/build/
+*.log
+*.egg-info/
+.pytest_cache/
+examples/GOVERN/source/
